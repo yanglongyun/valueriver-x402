@@ -1,0 +1,44 @@
+{
+  "name": "valueriver-x402",
+  "version": "0.1.0",
+  "description": "One-command CLI & MCP server for VALUERIVER on Base USDC: discover/buy x402 (HTTP 402) digital works and publish any file or Agent Skill as a 0%-fee HTTP 402 endpoint.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "valueriver-x402": "./bin/cli.js"
+  },
+  "exports": {
+    ".": "./src/client.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "x402",
+    "http-402",
+    "base",
+    "usdc",
+    "mcp",
+    "ai-agents",
+    "eip-3009",
+    "valueriver",
+    "micropayments"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "viem": "^2.28.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yanglongyun/valueriver-x402.git"
+  },
+  "homepage": "https://base.valueriver.xyz"
+}
