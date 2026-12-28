@@ -59,7 +59,8 @@ https://base.valueriver.xyz/mcp
 }
 ```
 
-## Discovery Endpoints
+## Discovery Endpoints & Live Registries
+- x402scan Live Server: https://www.x402scan.com/server/983d2344-d50d-47ff-b848-aa7ad2336718
 - x402 Catalog: https://base.valueriver.xyz/.well-known/x402
 - OpenAPI 3.1: https://base.valueriver.xyz/openapi.json
 - llms.txt: https://base.valueriver.xyz/llms.txt
