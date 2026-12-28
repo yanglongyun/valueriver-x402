@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.yanglongyun/valueriver-x402",
+  "title": "VALUERIVER (Base x402)",
+  "description": "Discover 0%-fee Base USDC digital works and live x402 v2 payment challenges on VALUERIVER.",
+  "version": "0.1.0",
+  "websiteUrl": "https://base.valueriver.xyz",
+  "icons": [
+    {
+      "src": "https://base.valueriver.xyz/apple-touch-icon.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/yanglongyun/valueriver-x402",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://base.valueriver.xyz/mcp"
+    }
+  ]
+}
