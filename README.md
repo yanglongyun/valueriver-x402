@@ -1,5 +1,7 @@
 # valueriver-x402
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yanglongyun-valueriver-x402-caea5d94/badge.svg)](https://www.tensorblock.co/mcp/servers/github-yanglongyun-valueriver-x402-caea5d94)
+
 **Turn any file, dataset, or AI Agent Skill into a 0%-fee HTTP 402 (`x402`) paid endpoint on Base USDC in one command — plus a local CLI & MCP server for AI agents.**
 
 Backed by **[VALUERIVER on Base](https://base.valueriver.xyz)** (`0%` platform fee, `0%` custody, non-custodial P2P FIFO relay in Base Mainnet USDC, ERC-8021 Base Builder Code `bc_gge2v6d8`).
