@@ -60,6 +60,8 @@ https://base.valueriver.xyz/mcp
 ```
 
 ## Discovery Endpoints & Live Registries
+- Official MCP Registry: https://registry.modelcontextprotocol.io/v0.1/servers?search=valueriver (`io.github.yanglongyun/valueriver-x402`)
+- Glama MCP Connector (Rated A): [![VALUERIVER MCP connector](https://glama.ai/mcp/connectors/io.github.yanglongyun/valueriver-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yanglongyun/valueriver-x402)
 - x402scan Live Server: https://www.x402scan.com/server/983d2344-d50d-47ff-b848-aa7ad2336718
 - x402 Catalog: https://base.valueriver.xyz/.well-known/x402
 - OpenAPI 3.1: https://base.valueriver.xyz/openapi.json
