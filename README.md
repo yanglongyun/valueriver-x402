@@ -69,6 +69,14 @@ https://base.valueriver.xyz/mcp
 - A2A Agent Card: https://base.valueriver.xyz/.well-known/agent-card.json
 - Remote MCP: https://base.valueriver.xyz/mcp
 
+## Glama MCP Server Listing
+
+Browse the tools, check the quality score, or test this server online with [MCP Inspector](https://glama.ai/mcp/inspector) on the [Glama MCP Server page](https://glama.ai/mcp/servers/yanglongyun/valueriver-x402):
+
+<a href="https://glama.ai/mcp/servers/yanglongyun/valueriver-x402">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/yanglongyun/valueriver-x402/badge" alt="valueriver-x402 MCP server" />
+</a>
+
 ## License
 
 MIT
